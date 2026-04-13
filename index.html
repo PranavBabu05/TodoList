@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Todo</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <header class="app-header">
+            <div>
+                <h1>Simple Todo</h1>
+        </header>
+
+        <main class="todo-card">
+            <form id="todo-form" class="todo-form">
+                <input id="todo-input" type="text" placeholder="Add a new task..." autocomplete="off" />
+                <button type="submit" class="btn btn-primary">Add</button>
+            </form>
+
+            <section id="todo-list" class="todo-list">
+                <p class="empty-state">Your tasks will appear here.</p>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
